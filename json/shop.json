@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "title": "Товар 1",
+        "vendor_code": "111",
+        "description": "Описание 1",
+        "price": 100,
+        "img": "./image/raket-1.jpg"
+    },
+    {
+        "id": "2",
+        "title": "Товар 2",
+        "vendor_code": "222",
+        "description": "Описание 2",
+        "price": 200,
+        "img": "./image/raket-2.jpg"
+    },
+    {
+        "id": "3",
+        "title": "Товар 3",
+        "vendor_code": "333",
+        "description": "Описание 3",
+        "price": 300,
+        "img": "./image/raket-3.jpg"
+    },
+    {
+        "id": "4",
+        "title": "Товар 4",
+        "vendor_code": "444",
+        "description": "Описание 4",
+        "price": 400,
+        "img": "./image/raket-4.jpg"
+    },
+    {
+        "id": "5",
+        "title": "Товар 5",
+        "vendor_code": "555",
+        "description": "Описание 5",
+        "price": 400,
+        "img": "./image/raket-5.jpg"
+    },
+    {
+        "id": "6",
+        "title": "Товар 6",
+        "vendor_code": "666",
+        "description": "Описание 6",
+        "price": 400,
+        "img": "./image/raket-6.jpg"
+    }
+]
